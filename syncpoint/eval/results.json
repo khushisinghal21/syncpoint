@@ -1,0 +1,76 @@
+{
+ "trials": 100,
+ "quota_per_window": 25,
+ "variants": {
+  "SyncPoint (all on)": {
+   "lost": 0,
+   "stale": 0,
+   "duplicated": 0,
+   "requests": 22853,
+   "crashes": 405,
+   "not_caught_up": 0,
+   "drain_jobs": 100,
+   "backdated": 469,
+   "rate_limited": 239,
+   "server_errors": 684,
+   "rows": 140591,
+   "bad_trials": 0
+  },
+  "exclusive cursor + deep offsets": {
+   "lost": 153,
+   "stale": 97,
+   "duplicated": 0,
+   "requests": 22782,
+   "crashes": 405,
+   "not_caught_up": 0,
+   "drain_jobs": 100,
+   "backdated": 468,
+   "rate_limited": 234,
+   "server_errors": 682,
+   "rows": 140575,
+   "bad_trials": 91
+  },
+  "offset saved after the data": {
+   "lost": 0,
+   "stale": 0,
+   "duplicated": 1289,
+   "requests": 22853,
+   "crashes": 405,
+   "not_caught_up": 0,
+   "drain_jobs": 100,
+   "backdated": 469,
+   "rate_limited": 239,
+   "server_errors": 684,
+   "rows": 140591,
+   "bad_trials": 60
+  },
+  "restart object on 429": {
+   "lost": 85764,
+   "stale": 387,
+   "duplicated": 0,
+   "requests": 133967,
+   "crashes": 53,
+   "not_caught_up": 100,
+   "drain_jobs": 4000,
+   "backdated": 506,
+   "rate_limited": 5147,
+   "server_errors": 3818,
+   "rows": 142081,
+   "bad_trials": 100
+  },
+  "no refresh window": {
+   "lost": 9,
+   "stale": 317,
+   "duplicated": 0,
+   "requests": 10101,
+   "crashes": 180,
+   "not_caught_up": 0,
+   "drain_jobs": 100,
+   "backdated": 425,
+   "rate_limited": 170,
+   "server_errors": 305,
+   "rows": 138504,
+   "bad_trials": 95
+  }
+ }
+}
